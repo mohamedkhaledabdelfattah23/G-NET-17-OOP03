@@ -1,4 +1,6 @@
-﻿using System.Security.AccessControl;
+﻿using Assignments_03.BookingTicket;
+using Assignments_03.BookingTicket.Inheritance;
+using System.Security.AccessControl;
 
 namespace Assignments_03
 {
@@ -57,6 +59,35 @@ namespace Assignments_03
 
             //        However, it cannot inherit from a sealed class. 
             #endregion
+
+
+            Cinema c1 = new Cinema("City Cinema");
+            c1.OpenCinema();
+
+
+
+            Ticket t1 = new StandardTicket("Inception", 120, "A-5");
+
+            Ticket t2 = new VIPTicket("Avengers", 200, true);
+
+            Ticket t3 = new IMAXTicket("Dune", 180, false);
+
+
+
+
+            c1.AddTicket(t1);
+
+            c1.AddTicket(t2);
+            
+            c1.AddTicket(t3);
+
+            c1.PrintAllTickets();
+
+            c1.CloseCinema();
+
+
+
+
 
 
 
